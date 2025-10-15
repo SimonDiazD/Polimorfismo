@@ -1,0 +1,5 @@
+com\mycompany\sistematransportepublico\ISistemaTarifario.class
+com\mycompany\sistematransportepublico\SistemaTransportePublico.class
+com\mycompany\sistematransportepublico\CentralControl.class
+com\mycompany\sistematransportepublico\Teleferico.class
+com\mycompany\sistematransportepublico\BusArticulado.class
